@@ -221,4 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-env/
+
+# Model files
+*.joblib
+!notebooks/study_performance_model.pkl

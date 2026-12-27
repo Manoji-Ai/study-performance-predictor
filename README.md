@@ -2,6 +2,12 @@
 
 An AI-powered web application that predicts student academic performance using Machine Learning and provides personalized study recommendations.
 
+## 🌐 Live Demo
+
+Try the application here:
+
+[StudySense AI – Live App](https://study-performance-predictor-qffm5gseu2jwsmzbdbswcu.streamlit.app/)
+
 ## 🌟 Project Overview
 
 StudySense AI uses student-related information to estimate academic performance. It helps identify students who may be at risk of failing and provides suggestions to improve their study habits.

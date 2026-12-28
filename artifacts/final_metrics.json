@@ -1,0 +1,150 @@
+{
+  "n_rows": 649,
+  "n_pass": 549,
+  "n_fail": 100,
+  "pct_pass": 84.59167950693374,
+  "pct_fail": 15.408320493066254,
+  "corr_selected": {
+    "studytime": 0.24978868999886306,
+    "absences": -0.09137905643875596,
+    "failures": -0.39331554804199254
+  },
+  "corr_other": {
+    "Medu": 0.2401507565735952,
+    "Fedu": 0.2117996791144517,
+    "Dalc": -0.20471939724815694,
+    "G1": 0.8263871247890486,
+    "G2": 0.9185480035603523
+  },
+  "n_train": 519,
+  "n_test": 130,
+  "test_fail": 20,
+  "test_pass": 110,
+  "lr": {
+    "accuracy": 0.7384615384615385,
+    "fail_precision": 0.28125,
+    "fail_recall": 0.45,
+    "fail_f1": 0.34615384615384615,
+    "roc_auc": 0.6520454545454545,
+    "cm": [
+      [
+        9,
+        11
+      ],
+      [
+        23,
+        87
+      ]
+    ]
+  },
+  "rf": {
+    "accuracy": 0.7461538461538462,
+    "fail_precision": 0.25925925925925924,
+    "fail_recall": 0.35,
+    "fail_f1": 0.2978723404255319,
+    "roc_auc": 0.5768181818181817,
+    "cm": [
+      [
+        7,
+        13
+      ],
+      [
+        20,
+        90
+      ]
+    ]
+  },
+  "baseline_accuracy": 0.8461538461538461,
+  "cv": {
+    "accuracy": {
+      "mean": 0.7843410852713177,
+      "std": 0.022358691154640994
+    },
+    "fail_precision": {
+      "mean": 0.3748754363915654,
+      "std": 0.04090128381687181
+    },
+    "fail_recall": {
+      "mean": 0.5800000000000001,
+      "std": 0.05099019513592784
+    },
+    "fail_f1": {
+      "mean": 0.4539027774543868,
+      "std": 0.03673337929647489
+    }
+  },
+  "coef": {
+    "studytime": {
+      "coef": 0.5282954851287303,
+      "odds": 1.696038919845856
+    },
+    "absences": {
+      "coef": -0.04623570486077299,
+      "odds": 0.9548168806854286
+    },
+    "failures": {
+      "coef": -1.4500177659326645,
+      "odds": 0.23456612077087258
+    },
+    "schoolsup": {
+      "coef": 0.4604332047486558,
+      "odds": 1.5847603620271642
+    },
+    "internet": {
+      "coef": 0.6078566560771796,
+      "odds": 1.8364909457092753
+    }
+  },
+  "vif": {
+    "studytime": 1.0533402501857967,
+    "absences": 1.0339627216532756,
+    "failures": 1.0549225237066338,
+    "schoolsup": 1.0111234387867778,
+    "internet": 1.0239367923781744
+  },
+  "thresholds": [
+    {
+      "threshold": 0.2,
+      "fail_recall": 0.9,
+      "fail_precision": 0.16071428571428573,
+      "accuracy": 0.26153846153846155,
+      "students_flagged": 112
+    },
+    {
+      "threshold": 0.3,
+      "fail_recall": 0.75,
+      "fail_precision": 0.18518518518518517,
+      "accuracy": 0.45384615384615384,
+      "students_flagged": 81
+    },
+    {
+      "threshold": 0.4,
+      "fail_recall": 0.65,
+      "fail_precision": 0.20967741935483872,
+      "accuracy": 0.5692307692307692,
+      "students_flagged": 62
+    },
+    {
+      "threshold": 0.5,
+      "fail_recall": 0.45,
+      "fail_precision": 0.28125,
+      "accuracy": 0.7384615384615385,
+      "students_flagged": 32
+    },
+    {
+      "threshold": 0.6,
+      "fail_recall": 0.3,
+      "fail_precision": 0.2857142857142857,
+      "accuracy": 0.7769230769230769,
+      "students_flagged": 21
+    },
+    {
+      "threshold": 0.7,
+      "fail_recall": 0.3,
+      "fail_precision": 0.35294117647058826,
+      "accuracy": 0.8076923076923077,
+      "students_flagged": 17
+    }
+  ],
+  "sklearn_version": "1.9.1"
+}
